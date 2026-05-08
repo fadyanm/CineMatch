@@ -3,6 +3,8 @@
 
 **CineMatch** is your intelligent movie discovery platform built with Streamlit. Get movie recommendations based on your preferences using content-based filtering and explore trending or genre-based films in a sleek, dark-themed interface.
 
+View the website demo here: https://youtu.be/TBvKfd2aDPc
+
 ---
 
 ## 🚀 Features
