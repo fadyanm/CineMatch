@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+
+# Model / pickle files
+*.pkl
+*.pkl.gz
+
+# System files
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Env
+.env
